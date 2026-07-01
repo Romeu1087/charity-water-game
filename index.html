@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catch the Clean Water</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>💧 Catch the Clean Water</h1>
+
+        <p>Catch clean water drops.</p>
+
+        <p>Avoid pollution and trash.</p>
+
+        <button id="startButton">
+            START GAME
+        </button>
+<hr>
+
+<h2>Score: <span id="score">0</span></h2>
+
+<h2>Time: <span id="timer">30</span></h2>
+
+<div id="gameArea">
+
+    <div id="drop">💧</div>
+
+    <div id="bucket">🪣</div>
+
+</div>
+
+<script src="script.js"></script>
+<div id="gameOver" style="display:none; text-align:center; margin-top:20px;">
+    <h2>🎉 Game Over!</h2>
+    <p>Your Final Score: <span id="finalScore"></span></p>
+    <button onclick="location.reload()">Play Again</button>
+</div>
+</body>
+</html>
